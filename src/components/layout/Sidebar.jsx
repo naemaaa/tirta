@@ -1,0 +1,1 @@
+// Sidebar.jsx — layout component
